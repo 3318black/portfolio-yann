@@ -120,18 +120,20 @@ export const es: SiteContent = {
         tint: "neutral",
         href: "https://appapppy-gm32tcl7sk2qhllhvg9vdv.streamlit.app/",
       },
-      /**
-       * maqueta — los tres proyectos siguientes vienen del diseño y no
-       * corresponden a ningún trabajo real. Sustituir por repositorios auténticos.
-       */
       {
         badge: "POWER BI",
         title: "ANÁLISIS DE VENTAS RETAIL",
         description:
-          "Dieciocho meses de transacciones reunidos en un único cuadro de mando: estacionalidad, margen por categoría y clasificación de tiendas. Del análisis salieron tres recomendaciones de surtido. Power BI, SQL, DAX.",
-        mediaLabel: "captura del cuadro de mando de ventas",
+          "418 000 líneas de tique en 18 meses y 16 tiendas, depuradas en SQL Server y modeladas en estrella. Seis páginas de Power BI y 65 medidas DAX: estacionalidad corregida del doble cómputo, márgenes por categoría, tiendas comparadas por metro cuadrado. De ahí salen tres recomendaciones de surtido cuantificadas, cada una con sus límites. Datos sintéticos. SQL Server, Power Query, DAX.",
+        mediaLabel: "power bi · página de síntesis",
+        image: "/projects/ventes-retail-synthese.png",
         tint: "green",
+        href: "https://github.com/3318black/VentesRetail",
       },
+      /**
+       * maqueta — los dos proyectos siguientes vienen del diseño y no
+       * corresponden a ningún trabajo real. Sustituir por repositorios auténticos.
+       */
       {
         badge: "TABLEAU",
         title: "CUADRO DE MANDO DE RRHH",
