@@ -130,6 +130,7 @@ export const fr: SiteContent = {
         mediaLabel: "power bi · page synthèse",
         image: "/projects/ventes-retail-synthese.png",
         tint: "green",
+        href: "https://github.com/3318black/VentesRetail",
       },
       /**
        * maquette — les deux projets suivants sont ceux du design, ils ne

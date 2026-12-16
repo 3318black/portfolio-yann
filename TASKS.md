@@ -91,9 +91,8 @@ Ce qui reste est signalé par un commentaire `maquette` dans le fichier.
 - [x] ~~Projet retail fictif~~ — remplacé par le vrai projet Power BI
       (418 000 lignes, 6 pages, 65 mesures DAX), données synthétiques
       signalées sur la carte. Capture de la page Synthèse en fond, sous un
-      voile sombre.
-- [ ] **Lien du projet retail** : renseigner `href` dans les trois fichiers de
-      langue une fois le dépôt `3318black/VentesRetail` poussé et public.
+      voile sombre. La carte entière pointe vers le dépôt public
+      [VentesRetail](https://github.com/3318black/VentesRetail).
 - [ ] **Les 2 autres projets** sont ceux de la maquette et ne correspondent à
       aucun travail réel (dashboard RH, mobilité urbaine).
       À remplacer par de vrais dépôts.
