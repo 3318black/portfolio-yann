@@ -120,18 +120,19 @@ export const en: SiteContent = {
         tint: "neutral",
         href: "https://appapppy-gm32tcl7sk2qhllhvg9vdv.streamlit.app/",
       },
-      /**
-       * mockup — the next three projects come from the design and match no
-       * real work. To be replaced with actual repositories.
-       */
       {
         badge: "POWER BI",
         title: "RETAIL SALES ANALYSIS",
         description:
-          "Eighteen months of transactions consolidated into a single dashboard: seasonality, margin by category and store ranking. Three assortment recommendations came out of the analysis. Power BI, SQL, DAX.",
-        mediaLabel: "retail sales dashboard screenshot",
+          "418,000 receipt lines across 18 months and 16 stores, cleaned in SQL Server and modelled as a star schema. Six Power BI pages and 62 DAX measures: seasonality corrected for double counting, margins by category, stores compared per square metre. Three costed assortment recommendations follow, each with its limits stated. Synthetic data. SQL Server, Power Query, DAX.",
+        mediaLabel: "power bi · summary page",
+        image: "/projects/ventes-retail-synthese.png",
         tint: "green",
       },
+      /**
+       * mockup — the next two projects come from the design and match no
+       * real work. To be replaced with actual repositories.
+       */
       {
         badge: "TABLEAU",
         title: "INTERACTIVE HR DASHBOARD",

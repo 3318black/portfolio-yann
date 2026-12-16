@@ -122,18 +122,19 @@ export const fr: SiteContent = {
         tint: "neutral",
         href: "https://appapppy-gm32tcl7sk2qhllhvg9vdv.streamlit.app/",
       },
-      /**
-       * maquette — les trois projets suivants sont ceux du design, ils ne
-       * correspondent à aucun travail réel. À remplacer par de vrais dépôts.
-       */
       {
         badge: "POWER BI",
         title: "ANALYSE DES VENTES RETAIL",
         description:
-          "18 mois de transactions consolidés en un dashboard unique : saisonnalité, marge par catégorie et classement des magasins. Trois recommandations d'assortiment issues de l'analyse. Power BI, SQL, DAX.",
-        mediaLabel: "capture dashboard ventes retail",
+          "418 000 lignes de ticket sur 18 mois et 16 magasins, nettoyées sous SQL Server puis modélisées en étoile. Six pages Power BI et 62 mesures DAX : saisonnalité corrigée du double comptage, marges par catégorie, magasins comparés au mètre carré. Trois recommandations d'assortiment chiffrées en découlent, chacune avec ses limites. Données synthétiques. SQL Server, Power Query, DAX.",
+        mediaLabel: "power bi · page synthèse",
+        image: "/projects/ventes-retail-synthese.png",
         tint: "green",
       },
+      /**
+       * maquette — les deux projets suivants sont ceux du design, ils ne
+       * correspondent à aucun travail réel. À remplacer par de vrais dépôts.
+       */
       {
         badge: "TABLEAU",
         title: "DASHBOARD RH INTERACTIF",

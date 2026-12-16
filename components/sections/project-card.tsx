@@ -92,12 +92,22 @@ export function ProjectCard({ project }: { project: Project }) {
       <MediaPlaceholder
         data-parallax
         src={project.image}
-        alt={project.image ? project.title : ""}
+        // Sous le voile, la capture n'est plus qu'une texture : la décrire
+        // ferait relire le titre de la carte aux lecteurs d'écran.
+        alt=""
         tint={project.tint}
         angle={115}
         stripeWidth={10}
         sizes="(max-width: 1240px) 100vw, 1112px"
         className="absolute inset-x-0 -inset-y-[10%] -z-10"
+        overlay={
+          project.image ? (
+            // Les captures de tableaux de bord sont claires : sans voile, le
+            // texte clair posé dessus devient illisible. 85 % garde un
+            // contraste supérieur à 7:1 même sur un fond blanc pur.
+            <div aria-hidden="true" className="absolute inset-0 bg-ink/85" />
+          ) : undefined
+        }
       />
 
       <span

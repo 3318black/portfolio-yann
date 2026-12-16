@@ -88,13 +88,19 @@ Ce qui reste est signalé par un commentaire `maquette` dans le fichier.
       [nsy-churn](https://github.com/3318black/nsy-churn), en tête de liste,
       chiffres repris de la mesure de référence du dépôt (14 septembre 2026).
       La carte entière pointe vers l'application Streamlit en ligne.
-- [ ] **Les 3 autres projets** sont ceux de la maquette et ne correspondent à
-      aucun travail réel (ventes retail, dashboard RH, mobilité urbaine).
+- [x] ~~Projet retail fictif~~ — remplacé par le vrai projet Power BI
+      (418 000 lignes, 6 pages, 62 mesures DAX), données synthétiques
+      signalées sur la carte. Capture de la page Synthèse en fond, sous un
+      voile sombre.
+- [ ] **Lien du projet retail** : renseigner `href` dans les trois fichiers de
+      langue une fois le dépôt `3318black/VentesRetail` poussé et public.
+- [ ] **Les 2 autres projets** sont ceux de la maquette et ne correspondent à
+      aucun travail réel (dashboard RH, mobilité urbaine).
       À remplacer par de vrais dépôts.
 - [ ] **Les 2 articles de veille** sont inventés, leurs liens factices.
       À remplacer ou masquer via `sections.showArticles = false`.
 - [ ] **Statistiques 12 / 24 / 4** — non vérifiées.
-- [ ] **Power BI, Tableau, Excel, R** dans la stack — non confirmés,
+- [ ] **Tableau, Excel, R** dans la stack — non confirmés (Power BI l'est),
       à retirer s'ils ne sont pas pratiqués.
 - [ ] **« Île-de-France »** dans la FAQ (question sur le télétravail) —
       localisation non confirmée.
@@ -137,7 +143,8 @@ Tout est validé par le code, le build et le HTML servi.
       1440 px.
 - [ ] **Autres images.** Déposer dans `public/`, puis renseigner le chemin dans
       le fichier de langue. `MediaPlaceholder` bascule seul sur `next/image`.
-      Restent : 4 captures de projets (dont nsy-churn), 2 illustrations d'articles.
+      Restent : 3 captures de projets (dont nsy-churn), 2 illustrations d'articles.
+      Une carte projet illustrée reçoit automatiquement un voile sombre.
 - [ ] **Carte de partage Open Graph** — `app/opengraph-image.tsx` était prévu au
       plan mais n'a pas été créé. Sans lui, les partages LinkedIn n'affichent
       aucune image.

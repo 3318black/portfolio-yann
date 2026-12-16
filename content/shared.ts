@@ -65,9 +65,9 @@ export const sectionFlags = {
 /**
  * Noms d'outils : ils ne se traduisent pas.
  *
- * POWER BI, TABLEAU, EXCEL et R viennent de la maquette et n'ont pas été
- * confirmés — Looker Studio est l'outil de restitution cité. Les retirer s'ils
- * ne sont pas réellement pratiqués.
+ * TABLEAU, EXCEL et R viennent de la maquette et n'ont pas été confirmés. Les
+ * retirer s'ils ne sont pas réellement pratiqués. POWER BI est confirmé par le
+ * projet d'analyse des ventes retail.
  */
 export const stackItems: readonly string[] = [
   "PYTHON",
