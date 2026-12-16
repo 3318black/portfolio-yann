@@ -89,7 +89,7 @@ Ce qui reste est signalé par un commentaire `maquette` dans le fichier.
       chiffres repris de la mesure de référence du dépôt (14 septembre 2026).
       La carte entière pointe vers l'application Streamlit en ligne.
 - [x] ~~Projet retail fictif~~ — remplacé par le vrai projet Power BI
-      (418 000 lignes, 6 pages, 62 mesures DAX), données synthétiques
+      (418 000 lignes, 6 pages, 65 mesures DAX), données synthétiques
       signalées sur la carte. Capture de la page Synthèse en fond, sous un
       voile sombre.
 - [ ] **Lien du projet retail** : renseigner `href` dans les trois fichiers de

@@ -124,7 +124,7 @@ export const en: SiteContent = {
         badge: "POWER BI",
         title: "RETAIL SALES ANALYSIS",
         description:
-          "418,000 receipt lines across 18 months and 16 stores, cleaned in SQL Server and modelled as a star schema. Six Power BI pages and 62 DAX measures: seasonality corrected for double counting, margins by category, stores compared per square metre. Three costed assortment recommendations follow, each with its limits stated. Synthetic data. SQL Server, Power Query, DAX.",
+          "418,000 receipt lines across 18 months and 16 stores, cleaned in SQL Server and modelled as a star schema. Six Power BI pages and 65 DAX measures: seasonality corrected for double counting, margins by category, stores compared per square metre. Three costed assortment recommendations follow, each with its limits stated. Synthetic data. SQL Server, Power Query, DAX.",
         mediaLabel: "power bi · summary page",
         image: "/projects/ventes-retail-synthese.png",
         tint: "green",

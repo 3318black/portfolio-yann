@@ -124,7 +124,7 @@ export const es: SiteContent = {
         badge: "POWER BI",
         title: "ANÁLISIS DE VENTAS RETAIL",
         description:
-          "418 000 líneas de tique en 18 meses y 16 tiendas, depuradas en SQL Server y modeladas en estrella. Seis páginas de Power BI y 62 medidas DAX: estacionalidad corregida del doble cómputo, márgenes por categoría, tiendas comparadas por metro cuadrado. De ahí salen tres recomendaciones de surtido cuantificadas, cada una con sus límites. Datos sintéticos. SQL Server, Power Query, DAX.",
+          "418 000 líneas de tique en 18 meses y 16 tiendas, depuradas en SQL Server y modeladas en estrella. Seis páginas de Power BI y 65 medidas DAX: estacionalidad corregida del doble cómputo, márgenes por categoría, tiendas comparadas por metro cuadrado. De ahí salen tres recomendaciones de surtido cuantificadas, cada una con sus límites. Datos sintéticos. SQL Server, Power Query, DAX.",
         mediaLabel: "power bi · página de síntesis",
         image: "/projects/ventes-retail-synthese.png",
         tint: "green",
