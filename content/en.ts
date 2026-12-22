@@ -97,9 +97,9 @@ export const en: SiteContent = {
     title: "ABOUT ME",
     body: "I'm Yann Niangara, a data analyst. A computer science degree, some application development, then a master's in data science: that technical background mostly serves one purpose — making data trustworthy before analysing it. That's where I spend most of my time, because an analysis is never worth more than the dataset behind it. Then come the statistics, the machine learning, and the reporting work — explaining a result as clearly as producing it. I'm open to permanent roles, freelance work and apprenticeships alike.",
     cta: { label: "MY BACKGROUND", href: NAV_ANCHORS.contact },
-    /** mockup — unverified figures, to confirm or correct */
+    /** Figures confirmed by Yann on 22 December 2026: the projects are those on the site. */
     stats: [
-      { value: 12, label: "Data projects delivered" },
+      { value: 5, label: "Data projects delivered" },
       { value: 24, label: "Months of data training" },
       { value: 4, label: "Certifications earned" },
     ],

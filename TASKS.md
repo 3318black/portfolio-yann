@@ -106,7 +106,9 @@ Ce qui reste est signalé par un commentaire `maquette` dans le fichier.
       (`sectionFlags.showArticles = false`, 22 décembre 2026) ; le lien
       « veille » de la navigation disparaît avec elle. La réactiver avec de
       vrais articles.
-- [ ] **Statistiques 12 / 24 / 4** — non vérifiées.
+- [x] ~~Statistiques 12 / 24 / 4 non vérifiées~~ — confirmées par Yann le
+      22 décembre 2026 : 5 projets (ceux du site, au lieu de 12), 24 mois de
+      formation, 4 certifications.
 - [ ] **Tableau, Excel, R** dans la stack — non confirmés (Power BI l'est),
       à retirer s'ils ne sont pas pratiqués.
 - [ ] **« Île-de-France »** dans la FAQ (question sur le télétravail) —

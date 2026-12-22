@@ -12,10 +12,10 @@ import type { SiteContent } from "@/content/types";
  * Contenu français — version de référence.
  *
  * Identité, positionnement, compétences, stack, FAQ et contact décrivent le
- * profil réel, comme les cinq projets. Restent issus de la maquette, donc
- * **non vérifiés** : les deux articles de veille, les statistiques et les
- * témoignages (articles et témoignages désactivés, voir `sectionFlags`). Ils
- * sont signalés par un commentaire « maquette » et suivis dans TASKS.md.
+ * profil réel, comme les cinq projets et les statistiques. Restent issus de
+ * la maquette, donc **non vérifiés** : les deux articles de veille et les
+ * témoignages, tous deux désactivés (voir `sectionFlags`). Ils sont signalés
+ * par un commentaire « maquette » et suivis dans TASKS.md.
  */
 export const fr: SiteContent = {
   identity: {
@@ -99,9 +99,9 @@ export const fr: SiteContent = {
     title: "À PROPOS DE MOI",
     body: "Je m'appelle Yann Niangara, data analyst. Une licence en informatique, du développement d'applications, puis un master en data science : ce parcours technique me sert surtout à fiabiliser la donnée avant de l'analyser. C'est là que je passe le plus de temps, parce qu'une analyse ne vaut jamais mieux que le jeu de données qui la porte. Ensuite viennent les statistiques, le machine learning, et le travail de restitution — expliquer un résultat aussi clairement que l'obtenir. Je suis ouvert au CDI, aux missions freelance comme à l'alternance.",
     cta: { label: "MON PARCOURS", href: NAV_ANCHORS.contact },
-    /** maquette — chiffres non vérifiés, à confirmer ou à corriger */
+    /** Chiffres confirmés par Yann le 22 décembre 2026 : les projets sont ceux du site. */
     stats: [
-      { value: 12, label: "Projets data réalisés" },
+      { value: 5, label: "Projets data réalisés" },
       { value: 24, label: "Mois de formation en data" },
       { value: 4, label: "Certifications obtenues" },
     ],
