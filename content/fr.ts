@@ -13,9 +13,9 @@ import type { SiteContent } from "@/content/types";
  *
  * Identité, positionnement, compétences, stack, FAQ et contact décrivent le
  * profil réel, comme les cinq projets. Restent issus de la maquette, donc
- * **non vérifiés** : les deux articles de veille, les statistiques et les témoignages
- * (ces derniers désactivés, voir `sectionFlags`). Ils sont signalés par un
- * commentaire « maquette » et suivis dans TASKS.md.
+ * **non vérifiés** : les deux articles de veille, les statistiques et les
+ * témoignages (articles et témoignages désactivés, voir `sectionFlags`). Ils
+ * sont signalés par un commentaire « maquette » et suivis dans TASKS.md.
  */
 export const fr: SiteContent = {
   identity: {
