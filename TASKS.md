@@ -102,8 +102,10 @@ Ce qui reste est signalé par un commentaire `maquette` dans le fichier.
       (données de démonstration signalées) et
       [gestion-hospitaliere](https://github.com/3318black/gestion-hospitaliere).
       Le site compte donc cinq projets ; l'intro de la section le dit.
-- [ ] **Les 2 articles de veille** sont inventés, leurs liens factices.
-      À remplacer ou masquer via `sections.showArticles = false`.
+- [x] ~~Les 2 articles de veille inventés~~ — section masquée
+      (`sectionFlags.showArticles = false`, 22 décembre 2026) ; le lien
+      « veille » de la navigation disparaît avec elle. La réactiver avec de
+      vrais articles.
 - [ ] **Statistiques 12 / 24 / 4** — non vérifiées.
 - [ ] **Tableau, Excel, R** dans la stack — non confirmés (Power BI l'est),
       à retirer s'ils ne sont pas pratiqués.
@@ -156,7 +158,8 @@ Tout est validé par le code, le build et le HTML servi.
 - [ ] **Carte de partage Open Graph** — `app/opengraph-image.tsx` était prévu au
       plan mais n'a pas été créé. Sans lui, les partages LinkedIn n'affichent
       aucune image.
-- [ ] **`favicon.ico`** — absent, le navigateur affiche l'icône par défaut.
+- [x] ~~`favicon.ico` absent~~ — `app/favicon.ico` (16, 32, 48 px),
+      `app/icon.svg` et `app/apple-icon.png` : un « Y » néon sur fond encre.
 - [ ] **`sitemap.ts` et `robots.ts`** — utiles au référencement.
 - [ ] Renseigner `NEXT_PUBLIC_SITE_URL` avec l'URL Vercel définitive.
 

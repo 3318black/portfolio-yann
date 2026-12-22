@@ -59,7 +59,12 @@ export const sectionFlags = {
    * qu'après avoir remplacé le contenu par de vrais retours.
    */
   showTestimonials: false,
-  showArticles: true,
+  /**
+   * Désactivé : les deux articles de veille de la maquette sont inventés et
+   * leurs liens factices. Ne repasser à `true` qu'avec de vrais articles. Le
+   * lien « veille » de la navigation disparaît avec la section.
+   */
+  showArticles: false,
 } as const;
 
 /**

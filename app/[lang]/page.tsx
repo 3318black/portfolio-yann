@@ -31,7 +31,13 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
     <>
       <SiteHeader
         identity={content.identity}
-        nav={content.nav}
+        // Une section masquée ne doit pas laisser derrière elle un lien de
+        // navigation qui pointe dans le vide.
+        nav={
+          content.sections.showArticles
+            ? content.nav
+            : content.nav.filter((item) => item.href !== NAV_ANCHORS.articles)
+        }
         ui={content.ui}
         locale={lang}
         contactLabel={content.ui.headerContact}
