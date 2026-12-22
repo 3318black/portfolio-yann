@@ -31,7 +31,7 @@ au navigateur, hormis `NEXT_PUBLIC_SITE_URL`.
 | `RESEND_API_KEY` | Clé API [Resend](https://resend.com/api-keys) |
 | `CONTACT_TO_EMAIL` | Adresse qui reçoit les messages |
 | `CONTACT_FROM_EMAIL` | Expéditeur ; domaine à vérifier dans Resend |
-| `NEXT_PUBLIC_SITE_URL` | URL publique (métadonnées, cartes de partage) |
+| `NEXT_PUBLIC_SITE_URL` | URL publique (métadonnées, cartes de partage). Facultative sur Vercel : le domaine de production est détecté seul |
 
 `.env.local` est ignoré par git. **Aucune clé ne doit être committée.**
 
