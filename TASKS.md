@@ -155,13 +155,18 @@ Tout est validé par le code, le build et le HTML servi.
       tracée depuis les résultats du moteur hôtelier, écran d'accueil de
       l'application nsy-churn en ligne. Restent : 2 illustrations d'articles.
       Une carte projet illustrée reçoit automatiquement un voile sombre.
-- [ ] **Carte de partage Open Graph** — `app/opengraph-image.tsx` était prévu au
-      plan mais n'a pas été créé. Sans lui, les partages LinkedIn n'affichent
-      aucune image.
+- [x] ~~Carte de partage Open Graph~~ — `app/[lang]/opengraph-image.tsx`,
+      une image 1200 × 630 par langue générée au build (photo, nom, rôle,
+      outils, adresse du site), polices du site lues dans `assets/fonts`.
+- [x] ~~Adresse canonique fausse en production~~ — `og:url` et le lien
+      canonique valaient `http://localhost:3000` faute de
+      `NEXT_PUBLIC_SITE_URL`. `lib/site-url.ts` se rabat désormais sur
+      `VERCEL_PROJECT_PRODUCTION_URL`, fournie par Vercel.
 - [x] ~~`favicon.ico` absent~~ — `app/favicon.ico` (16, 32, 48 px),
       `app/icon.svg` et `app/apple-icon.png` : un « Y » néon sur fond encre.
 - [ ] **`sitemap.ts` et `robots.ts`** — utiles au référencement.
-- [ ] Renseigner `NEXT_PUBLIC_SITE_URL` avec l'URL Vercel définitive.
+- [ ] `NEXT_PUBLIC_SITE_URL` : inutile tant que le site reste sur son domaine
+      Vercel ; à renseigner seulement pour un domaine personnalisé.
 
 ---
 

@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 
 import { SmoothScrollProvider } from "@/components/providers/smooth-scroll-provider";
 import { LOCALES, getContent, isLocale } from "@/content/index";
+import { siteUrl } from "@/lib/site-url";
 import "@/styles/globals.css";
 
 const spaceGrotesk = Space_Grotesk({
@@ -26,8 +27,6 @@ const ibmPlexMono = IBM_Plex_Mono({
   variable: "--font-ibm-plex-mono",
   display: "swap",
 });
-
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
 
 /** Les trois langues sont rendues statiquement au build : aucun coût serveur. */
 export function generateStaticParams() {
