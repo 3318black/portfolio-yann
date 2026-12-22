@@ -12,8 +12,8 @@ import type { SiteContent } from "@/content/types";
  * Contenu français — version de référence.
  *
  * Identité, positionnement, compétences, stack, FAQ et contact décrivent le
- * profil réel. Restent issus de la maquette, donc **non vérifiés** : les quatre
- * projets, les deux articles de veille, les statistiques et les témoignages
+ * profil réel, comme les cinq projets. Restent issus de la maquette, donc
+ * **non vérifiés** : les deux articles de veille, les statistiques et les témoignages
  * (ces derniers désactivés, voir `sectionFlags`). Ils sont signalés par un
  * commentaire « maquette » et suivis dans TASKS.md.
  */
@@ -110,7 +110,7 @@ export const fr: SiteContent = {
   projects: {
     title: "PROJETS PHARES",
     intro:
-      "Quatre analyses menées de la donnée brute à la recommandation, avec le détail des outils employés.",
+      "Cinq projets menés de la donnée brute à l'outil qui s'en sert, avec le détail des outils employés.",
     cta: { label: "VOIR TOUS LES PROJETS", href: githubProfile },
     items: [
       {
@@ -132,25 +132,32 @@ export const fr: SiteContent = {
         tint: "green",
         href: "https://github.com/3318black/VentesRetail",
       },
-      /**
-       * maquette — les deux projets suivants sont ceux du design, ils ne
-       * correspondent à aucun travail réel. À remplacer par de vrais dépôts.
-       */
       {
-        badge: "TABLEAU",
-        title: "DASHBOARD RH INTERACTIF",
+        badge: "PYTHON · MACHINE LEARNING",
+        title: "TARIFICATION HÔTELIÈRE",
         description:
-          "Suivi du turnover, de l'absentéisme et de la pyramide des âges pour 800 salariés. Filtres par service et par ancienneté. Tableau, Excel, nettoyage sous Python.",
-        mediaLabel: "capture dashboard RH",
+          "Moteur de revenue management hôtelier : segmentation des nuits, prévision de la demande par Gradient Boosting (3,2 chambres d'erreur moyenne sur une période de test jamais vue) et prix recommandé qui maximise la marge sous contraintes de capacité, de bornes et de variation journalière. Les limites sont affichées plutôt que masquées : élasticité biaisée par les prix passés, bandes de prix plutôt qu'un chiffre unique. API protégée par jeton, 58 tests. Données synthétiques ; projet en cours, la plateforme de données autour du moteur en est à la phase 1 sur 10. Python, scikit-learn, FastAPI.",
+        mediaLabel: "rapport du moteur · prix par segment",
         tint: "blue",
+        href: "https://github.com/3318black/hotel-pricing-platform",
       },
       {
-        badge: "PYTHON & SQL",
-        title: "MOBILITÉ URBAINE OPEN DATA",
+        badge: "DATA ENGINEERING",
+        title: "OBSERVATOIRE DES OFFRES D'EMPLOI DATA",
         description:
-          "Croisement de jeux de données publics pour cartographier les heures de saturation d'un réseau de transport. PostgreSQL, Pandas, Matplotlib.",
-        mediaLabel: "carte + graphiques Python",
+          "Chaîne complète, de la collecte d'offres d'emploi au tableau de bord : collecteur avec repli, réponses brutes conservées, ETL Pandas (villes, salaires, compétences), base PostgreSQL, API Flask avec authentification JWT et rôles, interface Next.js. Trois modèles scikit-learn prédisent le salaire, la catégorie et la séniorité d'une offre. L'API InfoJobs n'ayant pas répondu, les 540 offres sont des données de démonstration : c'est la chaîne technique qui est à juger. Python, Flask, PostgreSQL, Next.js.",
+        mediaLabel: "tableau de bord · offres et compétences",
         tint: "amber",
+        href: "https://github.com/3318black/job-market-analyzer",
+      },
+      {
+        badge: "BACKEND PYTHON",
+        title: "GESTION HOSPITALIÈRE",
+        description:
+          "Application web de gestion d'un établissement de santé : services, médecins, patients, chambres, admissions, consultations, médicaments et prescriptions, avec trois rapports d'activité. Les règles d'intégrité sont tenues par l'application : aucune fiche encore référencée ne peut être supprimée, aucune sortie ne peut précéder l'admission, aucun numéro de chambre n'est dupliqué. Les 30 pages sont parcourues par des tests automatisés. Python, Flask, SQLAlchemy, WTForms, SQL Server.",
+        mediaLabel: "application · tableau de bord",
+        tint: "panel",
+        href: "https://github.com/3318black/gestion-hospitaliere",
       },
     ],
   },

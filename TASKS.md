@@ -93,9 +93,15 @@ Ce qui reste est signalé par un commentaire `maquette` dans le fichier.
       signalées sur la carte. Capture de la page Synthèse en fond, sous un
       voile sombre. La carte entière pointe vers le dépôt public
       [VentesRetail](https://github.com/3318black/VentesRetail).
-- [ ] **Les 2 autres projets** sont ceux de la maquette et ne correspondent à
-      aucun travail réel (dashboard RH, mobilité urbaine).
-      À remplacer par de vrais dépôts.
+- [x] ~~Les 2 autres projets fictifs~~ (dashboard RH, mobilité urbaine) —
+      remplacés par trois vrais projets, chacun lié à son dépôt public
+      (22 décembre 2026) :
+      [hotel-pricing-platform](https://github.com/3318black/hotel-pricing-platform)
+      (présenté comme en cours, phase 1 sur 10, données synthétiques),
+      [job-market-analyzer](https://github.com/3318black/job-market-analyzer)
+      (données de démonstration signalées) et
+      [gestion-hospitaliere](https://github.com/3318black/gestion-hospitaliere).
+      Le site compte donc cinq projets ; l'intro de la section le dit.
 - [ ] **Les 2 articles de veille** sont inventés, leurs liens factices.
       À remplacer ou masquer via `sections.showArticles = false`.
 - [ ] **Statistiques 12 / 24 / 4** — non vérifiées.
@@ -142,7 +148,8 @@ Tout est validé par le code, le build et le HTML servi.
       1440 px.
 - [ ] **Autres images.** Déposer dans `public/`, puis renseigner le chemin dans
       le fichier de langue. `MediaPlaceholder` bascule seul sur `next/image`.
-      Restent : 3 captures de projets (dont nsy-churn), 2 illustrations d'articles.
+      Restent : 4 captures de projets (nsy-churn, tarification hôtelière,
+      observatoire, gestion hospitalière), 2 illustrations d'articles.
       Une carte projet illustrée reçoit automatiquement un voile sombre.
 - [ ] **Carte de partage Open Graph** — `app/opengraph-image.tsx` était prévu au
       plan mais n'a pas été créé. Sans lui, les partages LinkedIn n'affichent
