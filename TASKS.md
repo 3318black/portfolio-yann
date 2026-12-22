@@ -148,8 +148,10 @@ Tout est validé par le code, le build et le HTML servi.
       1440 px.
 - [ ] **Autres images.** Déposer dans `public/`, puis renseigner le chemin dans
       le fichier de langue. `MediaPlaceholder` bascule seul sur `next/image`.
-      Restent : 4 captures de projets (nsy-churn, tarification hôtelière,
-      observatoire, gestion hospitalière), 2 illustrations d'articles.
+      Les cinq cartes projets sont illustrées (22 décembre 2026) : captures des
+      applications lancées en local sur des données de démonstration, figure
+      tracée depuis les résultats du moteur hôtelier, écran d'accueil de
+      l'application nsy-churn en ligne. Restent : 2 illustrations d'articles.
       Une carte projet illustrée reçoit automatiquement un voile sombre.
 - [ ] **Carte de partage Open Graph** — `app/opengraph-image.tsx` était prévu au
       plan mais n'a pas été créé. Sans lui, les partages LinkedIn n'affichent

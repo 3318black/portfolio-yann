@@ -116,7 +116,8 @@ export const en: SiteContent = {
         title: "CHURN PREDICTION · KKBOX",
         description:
           "A live retention app for a streaming service. Every Monday, it ranks subscribers by their risk of leaving and tells the agent what to say to each one on the phone. Out of 50 calls a week, the model finds 14 actual churners on average, against 4 for a revenue-based ranking — measured over 76 past weeks it had never seen. Python, XGBoost, scikit-learn, Streamlit.",
-        mediaLabel: "live app · monday list",
+        mediaLabel: "live app · results",
+        image: "/projects/churn-application.png",
         tint: "neutral",
         href: "https://appapppy-gm32tcl7sk2qhllhvg9vdv.streamlit.app/",
       },
@@ -136,6 +137,7 @@ export const en: SiteContent = {
         description:
           "A hotel revenue management engine: it segments nights, forecasts demand with Gradient Boosting (3.2 rooms mean error on a test period it never saw) and recommends the price that maximises margin under capacity, floor, ceiling and daily-change constraints. Its limits are shown rather than hidden: elasticity biased by past prices, price bands rather than a single figure. Token-protected API, 58 tests. Synthetic data; work in progress, the data platform around the engine is at phase 1 of 10. Python, scikit-learn, FastAPI.",
         mediaLabel: "engine report · price per segment",
+        image: "/projects/tarification-hoteliere-rapport.png",
         tint: "blue",
         href: "https://github.com/3318black/hotel-pricing-platform",
       },
@@ -145,6 +147,7 @@ export const en: SiteContent = {
         description:
           "An end-to-end pipeline from job-ad collection to dashboard: a collector with a fallback, raw responses kept, a Pandas ETL (cities, salaries, skills), a PostgreSQL database, a Flask API with JWT authentication and roles, and a Next.js front end. Three scikit-learn models predict an ad's salary, category and seniority. The InfoJobs API never answered, so the 540 ads are demonstration data: what is on show is the pipeline. Python, Flask, PostgreSQL, Next.js.",
         mediaLabel: "dashboard · ads and skills",
+        image: "/projects/observatoire-emploi-dashboard.png",
         tint: "amber",
         href: "https://github.com/3318black/job-market-analyzer",
       },
@@ -154,6 +157,7 @@ export const en: SiteContent = {
         description:
           "A web application for running a healthcare facility: departments, doctors, patients, rooms, admissions, consultations, medicines and prescriptions, with three activity reports. Integrity rules are enforced by the application: a record still referenced cannot be deleted, a discharge cannot precede its admission, no room number is duplicated. All 30 pages are exercised by automated tests. Python, Flask, SQLAlchemy, WTForms, SQL Server.",
         mediaLabel: "application · dashboard",
+        image: "/projects/gestion-hospitaliere-dashboard.png",
         tint: "panel",
         href: "https://github.com/3318black/gestion-hospitaliere",
       },

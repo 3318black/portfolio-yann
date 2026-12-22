@@ -8,6 +8,7 @@ import {
   stripeLabelColor,
 } from "@/components/ui/media-placeholder";
 import type { Project } from "@/content/types";
+import { cn } from "@/lib/utils";
 import {
   DURATION,
   EASE,
@@ -87,7 +88,13 @@ export function ProjectCard({ project }: { project: Project }) {
     <article
       ref={ref}
       data-reveal="self"
-      className="group relative isolate flex min-h-[clamp(280px,30vw,360px)] flex-col items-center justify-center overflow-hidden rounded-panel px-[clamp(24px,7vw,96px)] py-14 text-center"
+      className={cn(
+        "group relative isolate flex min-h-[clamp(280px,30vw,360px)] flex-col items-center justify-center overflow-hidden rounded-panel px-[clamp(24px,7vw,96px)] py-14 text-center",
+        // Sous le voile, une capture sombre se confond avec le fond de page et
+        // la carte perd son contour. L'anneau est extérieur : le calque
+        // d'image, qui couvre tout l'intérieur, ne peut pas le masquer.
+        project.image && "ring-1 ring-line",
+      )}
     >
       <MediaPlaceholder
         data-parallax

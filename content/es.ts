@@ -116,7 +116,8 @@ export const es: SiteContent = {
         title: "PREDICCIÓN DE FUGA · KKBOX",
         description:
           "Aplicación en línea de apoyo a la retención para un servicio de streaming. Cada lunes, ordena a los abonados según su riesgo de baja e indica, para cada uno, qué decirle por teléfono. De 50 llamadas por semana, el modelo encuentra de media 14 bajas reales, frente a 4 con una ordenación por ingresos — medido sobre 76 semanas pasadas que nunca había visto. Python, XGBoost, scikit-learn, Streamlit.",
-        mediaLabel: "aplicación en línea · lista del lunes",
+        mediaLabel: "aplicación en línea · resultados",
+        image: "/projects/churn-application.png",
         tint: "neutral",
         href: "https://appapppy-gm32tcl7sk2qhllhvg9vdv.streamlit.app/",
       },
@@ -136,6 +137,7 @@ export const es: SiteContent = {
         description:
           "Motor de revenue management hotelero: segmenta las noches, prevé la demanda con Gradient Boosting (3,2 habitaciones de error medio en un periodo de prueba nunca visto) y recomienda el precio que maximiza el margen con restricciones de capacidad, límites y variación diaria. Sus límites se muestran en lugar de ocultarse: elasticidad sesgada por los precios pasados, bandas de precio en lugar de una sola cifra. API protegida por token, 58 pruebas. Datos sintéticos; proyecto en curso, la plataforma de datos alrededor del motor está en la fase 1 de 10. Python, scikit-learn, FastAPI.",
         mediaLabel: "informe del motor · precio por segmento",
+        image: "/projects/tarification-hoteliere-rapport.png",
         tint: "blue",
         href: "https://github.com/3318black/hotel-pricing-platform",
       },
@@ -145,6 +147,7 @@ export const es: SiteContent = {
         description:
           "Cadena completa, de la recogida de ofertas de empleo al panel: recolector con plan de respaldo, respuestas brutas conservadas, ETL con Pandas (ciudades, salarios, competencias), base PostgreSQL, API Flask con autenticación JWT y roles, interfaz Next.js. Tres modelos de scikit-learn predicen el salario, la categoría y la seniority de una oferta. Como la API de InfoJobs no respondió, las 540 ofertas son datos de demostración: lo que se evalúa es la cadena técnica. Python, Flask, PostgreSQL, Next.js.",
         mediaLabel: "panel · ofertas y competencias",
+        image: "/projects/observatoire-emploi-dashboard.png",
         tint: "amber",
         href: "https://github.com/3318black/job-market-analyzer",
       },
@@ -154,6 +157,7 @@ export const es: SiteContent = {
         description:
           "Aplicación web de gestión de un centro de salud: servicios, médicos, pacientes, habitaciones, ingresos, consultas, medicamentos y recetas, con tres informes de actividad. Las reglas de integridad las aplica la aplicación: no se puede borrar una ficha aún referenciada, ninguna alta puede preceder al ingreso, ningún número de habitación se duplica. Las 30 páginas están cubiertas por pruebas automáticas. Python, Flask, SQLAlchemy, WTForms, SQL Server.",
         mediaLabel: "aplicación · panel",
+        image: "/projects/gestion-hospitaliere-dashboard.png",
         tint: "panel",
         href: "https://github.com/3318black/gestion-hospitaliere",
       },
