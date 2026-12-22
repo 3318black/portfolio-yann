@@ -70,9 +70,8 @@ export const sectionFlags = {
 /**
  * Noms d'outils : ils ne se traduisent pas.
  *
- * TABLEAU, EXCEL et R viennent de la maquette et n'ont pas été confirmés. Les
- * retirer s'ils ne sont pas réellement pratiqués. POWER BI est confirmé par le
- * projet d'analyse des ventes retail.
+ * Liste confirmée par Yann le 22 décembre 2026, Tableau, Excel et R compris.
+ * POWER BI est en outre illustré par le projet d'analyse des ventes retail.
  */
 export const stackItems: readonly string[] = [
   "PYTHON",
