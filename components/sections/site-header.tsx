@@ -209,10 +209,16 @@ export function SiteHeader({
         </div>
       </div>
 
-      <div className="flex flex-wrap items-center gap-2.5">
+      {/* min-w-0 et max-w-full, ici et sur l'emplacement de la gélule : sans
+          eux, un élément flex ne rétrécit jamais sous la largeur de son
+          contenu. La gélule débordait alors de 40 px à 360 px de large, et le
+          débordement étant masqué sur le <body>, « veille » devenait
+          inatteignable au lieu de défiler. */}
+      <div className="flex min-w-0 max-w-full flex-wrap items-center gap-2.5">
         <LocaleSwitcher current={locale} label={ui.localeSwitcherLabel} />
 
         <div
+          className="min-w-0 max-w-full"
           style={
             isDetached && slotSize
               ? { width: slotSize.width, height: slotSize.height }
