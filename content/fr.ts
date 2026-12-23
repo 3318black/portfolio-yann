@@ -1,6 +1,7 @@
 import {
   NAV_ANCHORS,
   githubProfile,
+  linkedinProfile,
   identityShared,
   sectionFlags,
   socials,
@@ -98,7 +99,7 @@ export const fr: SiteContent = {
   about: {
     title: "À PROPOS DE MOI",
     body: "Je m'appelle Yann Niangara, data analyst. Une licence en informatique, du développement d'applications, puis un master en data science : ce parcours technique me sert surtout à fiabiliser la donnée avant de l'analyser. C'est là que je passe le plus de temps, parce qu'une analyse ne vaut jamais mieux que le jeu de données qui la porte. Ensuite viennent les statistiques, le machine learning, et le travail de restitution — expliquer un résultat aussi clairement que l'obtenir. Je suis ouvert au CDI, aux missions freelance comme à l'alternance.",
-    cta: { label: "MON PARCOURS", href: NAV_ANCHORS.contact },
+    cta: { label: "MON PARCOURS", href: linkedinProfile },
     /** Chiffres confirmés par Yann le 22 décembre 2026 : les projets sont ceux du site. */
     stats: [
       { value: 5, label: "Projets data réalisés" },

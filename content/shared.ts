@@ -42,11 +42,12 @@ export const identityShared = {
  * profil : renvoyer vers la page d'accueil de Kaggle aurait donné un lien mort
  * en apparence légitime. Le réinsérer ici suffit à le rétablir.
  */
+/** Repris par le bouton de la section À propos, qui renvoie au parcours. */
+export const linkedinProfile =
+  "https://www.linkedin.com/in/yann-niangara-9b32a1395/";
+
 export const socials: readonly NavLink[] = [
-  {
-    label: "LINKEDIN",
-    href: "https://www.linkedin.com/in/yann-niangara-9b32a1395/",
-  },
+  { label: "LINKEDIN", href: linkedinProfile },
   { label: "GITHUB", href: "https://github.com/3318black" },
 ];
 
