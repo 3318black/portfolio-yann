@@ -175,7 +175,7 @@ Ce qui reste est signalé par un commentaire `maquette` dans le fichier.
       `VERCEL_PROJECT_PRODUCTION_URL`, fournie par Vercel.
 - [x] ~~`favicon.ico` absent~~ — `app/favicon.ico` (16, 32, 48 px),
       `app/icon.svg` et `app/apple-icon.png` : un « Y » néon sur fond encre.
-- [ ] **`sitemap.ts` et `robots.ts`** — utiles au référencement.
+- [x] **`sitemap.ts` et `robots.ts`** — les trois langues avec leurs variantes `hreflang` ; `/api/` exclu
 - [ ] `NEXT_PUBLIC_SITE_URL` : inutile tant que le site reste sur son domaine
       Vercel ; à renseigner seulement pour un domaine personnalisé.
 
