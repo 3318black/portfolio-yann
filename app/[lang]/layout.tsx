@@ -64,6 +64,10 @@ export async function generateMetadata({
     },
     twitter: { card: "summary_large_image", title, description: hero.subtitle },
     robots: { index: true, follow: true },
+    // Preuve de propriété pour Google Search Console (propriété « préfixe
+    // d'URL »). Le jeton n'est pas secret : il est fait pour être lu dans la
+    // page. Le retirer ferait perdre l'accès à la Search Console.
+    verification: { google: "QSnyqcZDy9lJQPGRtccZ73SxrbktEAsEVtbs0T4Ehp8" },
   };
 }
 
