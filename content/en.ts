@@ -49,7 +49,7 @@ export const en: SiteContent = {
     title:
       "Your Data Already Holds The Answers. My Job Is To Make Them Readable.",
     subtitle:
-      "Data analyst with a master's in data science. I bring the messiest datasets back into working order, draw reliable statistical and predictive analysis from them, and turn the result into something a team can actually read, in Looker Studio.",
+      "Data analyst with a master's in data science. I bring the messiest datasets back into working order, draw reliable statistical and predictive analysis from them, and turn the result into something a team can actually read, in Power BI or Looker Studio.",
     cta: { label: "selected projects", href: NAV_ANCHORS.projects },
     strip: {
       text: "A look at my background — a computer science degree, application development, then a master's in data science — and the projects that shaped how I work.",
@@ -76,7 +76,7 @@ export const en: SiteContent = {
       },
       {
         title: "4. VISUALISATION & REPORTING",
-        body: "Looker Studio for shared dashboards, Matplotlib and Seaborn for analysis. Charts chosen for the question at hand and annotated, so a non-technical team knows what to do with them.",
+        body: "Power BI and Looker Studio for shared dashboards, Matplotlib and Seaborn for analysis. Charts chosen for the question at hand and annotated, so a non-technical team knows what to do with them.",
       },
       {
         title: "5. SQL & DATABASES",
@@ -217,7 +217,7 @@ export const en: SiteContent = {
     items: [
       {
         title: "WHICH TECHNOLOGIES DO YOU USE?",
-        body: "Python (Pandas, NumPy, scikit-learn) and SQL daily, PostgreSQL for databases, Looker Studio for shared dashboards. FastAPI and Flask when a process needs exposing, Git for version control.",
+        body: "Python (Pandas, NumPy, scikit-learn) and SQL daily, PostgreSQL for databases, Power BI (DAX, Power Query) and Looker Studio for shared dashboards. FastAPI and Flask when a process needs exposing, Git for version control.",
       },
       {
         title: "WHAT KIND OF ROLE ARE YOU LOOKING FOR?",
@@ -225,7 +225,7 @@ export const en: SiteContent = {
       },
       {
         title: "HOW DO YOU APPROACH A DATA PROJECT?",
-        body: "Framing the business question, then a systematic quality audit: until the dataset is trustworthy, the analysis means nothing. Exploration follows, modelling where it earns its place, then the reporting — a document, a Looker Studio dashboard or an API, depending on the use. Every cleaning decision is documented and repeatable.",
+        body: "Framing the business question, then a systematic quality audit: until the dataset is trustworthy, the analysis means nothing. Exploration follows, modelling where it earns its place, then the reporting — a document, a Power BI or Looker Studio dashboard, or an API, depending on the use. Every cleaning decision is documented and repeatable.",
       },
       {
         title: "HAVE YOU WORKED IN A TEAM?",
