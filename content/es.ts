@@ -1,6 +1,7 @@
 import {
   NAV_ANCHORS,
   githubProfile,
+  linkedinProfile,
   identityShared,
   sectionFlags,
   socials,
@@ -96,7 +97,7 @@ export const es: SiteContent = {
   about: {
     title: "SOBRE MÍ",
     body: "Me llamo Yann Niangara y soy data analyst. Un grado en informática, desarrollo de aplicaciones y después un máster en ciencia de datos: esa base técnica me sirve sobre todo para hacer fiables los datos antes de analizarlos. Ahí es donde paso más tiempo, porque un análisis nunca vale más que el conjunto de datos que lo sostiene. Después llegan la estadística, el machine learning y el trabajo de presentación — explicar un resultado con la misma claridad con la que se obtiene. Estoy abierto tanto a un puesto fijo como a proyectos freelance o a un contrato en alternancia.",
-    cta: { label: "MI TRAYECTORIA", href: NAV_ANCHORS.contact },
+    cta: { label: "MI TRAYECTORIA", href: linkedinProfile },
     /** Cifras confirmadas por Yann el 22 de diciembre de 2026: los proyectos son los del sitio. */
     stats: [
       { value: 5, label: "Proyectos de datos realizados" },
