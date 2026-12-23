@@ -119,17 +119,23 @@ Ce qui reste est signalé par un commentaire `maquette` dans le fichier.
 
 ### Configurer Resend en production
 
-- [ ] Créer la clé API et vérifier un domaine d'envoi
-- [ ] Renseigner `RESEND_API_KEY`, `CONTACT_TO_EMAIL`, `CONTACT_FROM_EMAIL`
-      et `NEXT_PUBLIC_SITE_URL` dans les variables d'environnement Vercel
-- [ ] Envoyer un message de bout en bout et vérifier la réception + le `replyTo`
+- [x] Compte et clé API créés le 23 décembre 2026. Pas de domaine vérifié :
+      l'expéditeur de test `onboarding@resend.dev` suffit, car il livre à
+      l'adresse du compte et le formulaire n'écrit qu'à Yann
+- [x] `RESEND_API_KEY`, `CONTACT_TO_EMAIL`, `CONTACT_FROM_EMAIL` renseignées
+      sur Vercel (Production et Preview, type Secret). `NEXT_PUBLIC_SITE_URL`
+      est inutile : l'adresse vient de `VERCEL_PROJECT_PRODUCTION_URL`
+- [x] `@react-email/render` ajouté (PR #13) : sans lui, chaque envoi échouait
+- [x] Message envoyé depuis le site en ligne : reçu, et « Répondre » vise bien
+      l'expéditeur
 
-> Sans ces variables, la route répond `500` et le formulaire affiche une erreur.
+> Si `CONTACT_TO_EMAIL` change pour une adresse autre que celle du compte
+> Resend, il faudra vérifier un domaine d'envoi et changer `CONTACT_FROM_EMAIL`.
 
 ### Vérifier dans un vrai navigateur
 
-**Rien n'a été observé à l'œil** : aucun outil navigateur n'était disponible.
-Tout est validé par le code, le build et le HTML servi.
+**Observé en partie** le 22 décembre 2026 : l'en-tête et la section Projets
+à 360 et 1440 px. Le reste n'a pas encore été regardé à l'œil.
 
 - [ ] Scroll fluide Lenis, révélations, parallaxe des cartes projets
 - [ ] Navbar détachée : seuil de déclenchement, position, entrée et sortie
@@ -202,5 +208,5 @@ Tout est validé par le code, le build et le HTML servi.
 - [ ] Pages de détail `/projets/[slug]` — écartées au plan pour rester fidèle à
       la maquette, qui est une page unique. Demanderait de créer un style non
       fourni par le design.
-- [ ] Version anglaise du site
+- [x] ~~Version anglaise du site~~ — faite, avec l'espagnol (`content/en.ts`, `es.ts`)
 - [ ] Mode clair — hors périmètre : le design est exclusivement sombre
