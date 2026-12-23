@@ -142,8 +142,9 @@ Ce qui reste est signalé par un commentaire `maquette` dans le fichier.
 - [x] Rendu à 360 / 768 / 1024 / 1440 px : aucun débordement horizontal
 - [x] `prefers-reduced-motion` activé → contenu visible d'emblée, aucun mouvement
 - [x] FAQ : les six questions s'ouvrent ; aucun lien ni ancre cassé
-- [ ] Fluidité du scroll Lenis et parallaxe : à juger à l'œil sur un vrai écran,
-      une capture ne montre pas le mouvement
+- [x] Fluidité du scroll Lenis et parallaxe, mesurées image par image à la
+      molette : 60 images/s sans saccade. La parallaxe avait une image de retard
+      (abonnement Lenis → ScrollTrigger jamais posé), corrigé (PR #20)
 - [ ] Comparaison côte à côte avec la maquette source
 
 ---

@@ -1,7 +1,7 @@
 "use client";
 
 import * as React from "react";
-import { ReactLenis, type LenisRef } from "lenis/react";
+import { ReactLenis, useLenis, type LenisRef } from "lenis/react";
 
 import {
   ScrollTrigger,
@@ -19,6 +19,21 @@ import {
  * interne de Lenis (`autoRaf: false`) et c'est le ticker GSAP — horloge
  * unique — qui l'avance.
  */
+/**
+ * Recalcule les ScrollTrigger dans la même image que le défilement de Lenis.
+ *
+ * Doit vivre **à l'intérieur** de `<ReactLenis>` : l'instance Lenis n'est créée
+ * qu'après le premier rendu, si bien qu'un `lenis.on("scroll", …)` posé dans
+ * l'effet du parent tombe sur `undefined` et ne s'abonne jamais. `useLenis`,
+ * lui, s'abonne dès que l'instance existe. Sans cet abonnement, ScrollTrigger
+ * n'apprend le défilement qu'à l'image suivante : la parallaxe des cartes
+ * prenait une image de retard (jusqu'à 3 px mesurés en défilement rapide).
+ */
+function ScrollTriggerSync() {
+  useLenis(ScrollTrigger.update);
+  return null;
+}
+
 export function SmoothScrollProvider({
   children,
 }: {
@@ -37,14 +52,10 @@ export function SmoothScrollProvider({
     // et le scroll fait un bond.
     gsap.ticker.lagSmoothing(0);
 
-    const lenis = lenisRef.current?.lenis;
-    lenis?.on("scroll", ScrollTrigger.update);
-
     refreshScrollTriggerAfterFonts();
 
     return () => {
       gsap.ticker.remove(update);
-      lenis?.off("scroll", ScrollTrigger.update);
     };
   }, []);
 
@@ -62,6 +73,7 @@ export function SmoothScrollProvider({
         lerp: 0.1,
       }}
     >
+      <ScrollTriggerSync />
       {children}
     </ReactLenis>
   );
