@@ -75,8 +75,16 @@ export function SiteHeader({
           trigger: element,
           start: "top 50%",
           end: "bottom 50%",
+          // La sortie d'une section doit aussi éteindre son lien : sinon le
+          // dernier lien allumé le reste sur le hero, la FAQ et le contact, qui
+          // n'ont pas d'entrée dans le menu. Mise à jour fonctionnelle, car
+          // l'entrée dans la section voisine peut être traitée avant ou après
+          // cette sortie.
           onToggle: (self) => {
-            if (self.isActive) setActiveHref(item.href);
+            setActiveHref((current) => {
+              if (self.isActive) return item.href;
+              return current === item.href ? undefined : current;
+            });
           },
         });
       });

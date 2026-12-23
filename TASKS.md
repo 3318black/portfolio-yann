@@ -134,13 +134,16 @@ Ce qui reste est signalé par un commentaire `maquette` dans le fichier.
 
 ### Vérifier dans un vrai navigateur
 
-**Observé en partie** le 22 décembre 2026 : l'en-tête et la section Projets
-à 360 et 1440 px. Le reste n'a pas encore été regardé à l'œil.
+**Observé le 23 décembre 2026** dans un navigateur, sur le site en ligne.
 
-- [ ] Scroll fluide Lenis, révélations, parallaxe des cartes projets
-- [ ] Navbar détachée : seuil de déclenchement, position, entrée et sortie
-- [ ] Rendu à 360 / 768 / 1024 / 1440 px
-- [ ] `prefers-reduced-motion` activé → contenu visible, aucun mouvement
+- [x] Révélations au défilement : les 48 blocs animés apparaissent, à toutes les largeurs
+- [x] Navbar détachée : se détache et revient. Le lien actif restait allumé
+      hors des sections du menu, corrigé (PR #15)
+- [x] Rendu à 360 / 768 / 1024 / 1440 px : aucun débordement horizontal
+- [x] `prefers-reduced-motion` activé → contenu visible d'emblée, aucun mouvement
+- [x] FAQ : les six questions s'ouvrent ; aucun lien ni ancre cassé
+- [ ] Fluidité du scroll Lenis et parallaxe : à juger à l'œil sur un vrai écran,
+      une capture ne montre pas le mouvement
 - [ ] Comparaison côte à côte avec la maquette source
 
 ---

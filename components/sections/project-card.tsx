@@ -137,7 +137,8 @@ export function ProjectCard({ project }: { project: Project }) {
             className="transition-colors after:absolute after:inset-0 after:content-[''] group-hover:text-neon"
           >
             {project.title}
-            <span aria-hidden="true"> ↗</span>
+            {/* Espace insécable : sur mobile, la flèche restait seule sur sa ligne. */}
+            <span aria-hidden="true">{" ↗"}</span>
           </a>
         ) : (
           project.title
