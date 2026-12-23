@@ -98,7 +98,7 @@ export const fr: SiteContent = {
 
   about: {
     title: "À PROPOS DE MOI",
-    body: "Je m'appelle Yann Niangara, data analyst. Une licence en informatique, du développement d'applications, puis un master en data science : ce parcours technique me sert surtout à fiabiliser la donnée avant de l'analyser. C'est là que je passe le plus de temps, parce qu'une analyse ne vaut jamais mieux que le jeu de données qui la porte. Ensuite viennent les statistiques, le machine learning, et le travail de restitution — expliquer un résultat aussi clairement que l'obtenir. Je suis ouvert au CDI, aux missions freelance comme à l'alternance.",
+    body: "Je m'appelle Yann Niangara, data analyst. Une licence en informatique, du développement d'applications, puis un master en data science : ce parcours technique me sert surtout à fiabiliser la donnée avant de l'analyser. C'est là que je passe le plus de temps, parce qu'une analyse ne vaut jamais mieux que le jeu de données qui la porte. Ensuite viennent les statistiques, le machine learning, et le travail de restitution — expliquer un résultat aussi clairement que l'obtenir. Je suis ouvert au CDI comme aux missions freelance.",
     cta: { label: "MON PARCOURS", href: linkedinProfile },
     /** Chiffres confirmés par Yann le 22 décembre 2026 : les projets sont ceux du site. */
     stats: [
@@ -226,7 +226,7 @@ export const fr: SiteContent = {
       },
       {
         title: "QUEL TYPE DE POSTE RECHERCHEZ-VOUS ?",
-        body: "Je suis ouvert au CDI comme aux missions freelance, et l'alternance reste envisageable. Le format compte moins que le sujet : les projets où la donnée débouche sur une décision ou un outil réellement utilisé.",
+        body: "Je suis ouvert au CDI comme aux missions freelance. Le format compte moins que le sujet : les projets où la donnée débouche sur une décision ou un outil réellement utilisé.",
       },
       {
         title: "COMMENT TRAVAILLEZ-VOUS SUR UN PROJET DATA ?",
@@ -278,12 +278,11 @@ export const fr: SiteContent = {
   contact: {
     title: "TRAVAILLONS ENSEMBLE",
     intro:
-      "Un poste, une mission freelance ou une alternance : dites-moi ce dont vous avez besoin, je réponds sous 24 h.",
+      "Un poste ou une mission freelance : dites-moi ce dont vous avez besoin, je réponds sous 24 h.",
     submitLabel: "ENVOYER",
     submittingLabel: "ENVOI…",
     subjectLabels: {
       job: "Poste (CDI/CDD)",
-      apprenticeship: "Alternance",
       freelance: "Mission freelance",
       other: "Autre",
     },

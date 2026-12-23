@@ -96,7 +96,7 @@ export const es: SiteContent = {
 
   about: {
     title: "SOBRE MÍ",
-    body: "Me llamo Yann Niangara y soy data analyst. Un grado en informática, desarrollo de aplicaciones y después un máster en ciencia de datos: esa base técnica me sirve sobre todo para hacer fiables los datos antes de analizarlos. Ahí es donde paso más tiempo, porque un análisis nunca vale más que el conjunto de datos que lo sostiene. Después llegan la estadística, el machine learning y el trabajo de presentación — explicar un resultado con la misma claridad con la que se obtiene. Estoy abierto tanto a un puesto fijo como a proyectos freelance o a un contrato en alternancia.",
+    body: "Me llamo Yann Niangara y soy data analyst. Un grado en informática, desarrollo de aplicaciones y después un máster en ciencia de datos: esa base técnica me sirve sobre todo para hacer fiables los datos antes de analizarlos. Ahí es donde paso más tiempo, porque un análisis nunca vale más que el conjunto de datos que lo sostiene. Después llegan la estadística, el machine learning y el trabajo de presentación — explicar un resultado con la misma claridad con la que se obtiene. Estoy abierto tanto a un puesto fijo como a proyectos freelance.",
     cta: { label: "MI TRAYECTORIA", href: linkedinProfile },
     /** Cifras confirmadas por Yann el 22 de diciembre de 2026: los proyectos son los del sitio. */
     stats: [
@@ -224,7 +224,7 @@ export const es: SiteContent = {
       },
       {
         title: "¿QUÉ TIPO DE PUESTO BUSCA?",
-        body: "Estoy abierto tanto a un puesto fijo como a proyectos freelance, y la alternancia sigue siendo una opción. El formato importa menos que el tema: proyectos donde el dato desemboque en una decisión o en una herramienta que se use de verdad.",
+        body: "Estoy abierto tanto a un puesto fijo como a proyectos freelance. El formato importa menos que el tema: proyectos donde el dato desemboque en una decisión o en una herramienta que se use de verdad.",
       },
       {
         title: "¿CÓMO ABORDA UN PROYECTO DE DATOS?",
@@ -276,12 +276,11 @@ export const es: SiteContent = {
   contact: {
     title: "TRABAJEMOS JUNTOS",
     intro:
-      "Un puesto, un proyecto freelance o un contrato en alternancia: dígame qué necesita y le respondo en menos de 24 h.",
+      "Un puesto o un proyecto freelance: dígame qué necesita y le respondo en menos de 24 h.",
     submitLabel: "ENVIAR",
     submittingLabel: "ENVIANDO…",
     subjectLabels: {
       job: "Puesto fijo",
-      apprenticeship: "Alternancia",
       freelance: "Proyecto freelance",
       other: "Otro",
     },
