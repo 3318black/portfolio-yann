@@ -158,15 +158,14 @@ La §0 décrit deux MCP à installer. Dans les faits :
 
 ## 11. Deux limites à ne pas masquer
 
-- **Le contenu livré est celui de la maquette, donc factice.** Les quatre
-  témoignages sont attribués à des personnes nommées qui n'existent pas. Ils
-  doivent être remplacés, ou masqués via `sections.showTestimonials = false`,
-  avant toute mise en ligne. Idem pour l'email, le téléphone, les liens sociaux
-  et les statistiques.
-- **Le rendu n'a jamais été observé dans un navigateur.** Aucun outil de ce type
-  n'était disponible pendant la construction : tout est validé par le build, le
-  HTML servi et le CSS compilé. Le scroll, les animations et le responsive
-  restent à confirmer à l'œil sur un déploiement de prévisualisation.
+- **Deux sections de la maquette restent masquées, faute de contenu réel.**
+  Les témoignages (attribués à des personnes qui n'existent pas) et la veille
+  (articles inventés) sont coupés via `showTestimonials` et `showArticles`.
+  Ne les réactiver qu'avec du contenu vrai. Projets, statistiques, email et
+  liens sociaux sont réels depuis décembre 2026.
+- **Le rendu n'a été observé qu'en partie dans un navigateur** : l'en-tête et
+  la section Projets, à 360 et 1440 px. Le scroll, les animations, les autres
+  largeurs et `prefers-reduced-motion` restent à confirmer à l'œil.
 
 <!-- BEGIN:nextjs-agent-rules -->
 
