@@ -37,18 +37,19 @@ export const identityShared = {
   portraitFocus: "50% 25%",
 } as const;
 
-/**
- * La maquette prévoyait un troisième lien « KAGGLE ». Il est retiré faute de
- * profil : renvoyer vers la page d'accueil de Kaggle aurait donné un lien mort
- * en apparence légitime. Le réinsérer ici suffit à le rétablir.
- */
 /** Repris par le bouton de la section À propos, qui renvoie au parcours. */
 export const linkedinProfile =
   "https://www.linkedin.com/in/yann-niangara-9b32a1395/";
 
+/**
+ * Le troisième lien de la maquette, « KAGGLE », avait été retiré faute de
+ * profil. Il est rétabli depuis que le profil porte de vrais jeux de données
+ * et notebooks : un profil vide aurait desservi plus qu'aidé.
+ */
 export const socials: readonly NavLink[] = [
   { label: "LINKEDIN", href: linkedinProfile },
   { label: "GITHUB", href: "https://github.com/3318black" },
+  { label: "KAGGLE", href: "https://www.kaggle.com/yannniangara" },
 ];
 
 export const githubProfile = "https://github.com/3318black";
