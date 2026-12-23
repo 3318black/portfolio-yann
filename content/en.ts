@@ -96,7 +96,7 @@ export const en: SiteContent = {
 
   about: {
     title: "ABOUT ME",
-    body: "I'm Yann Niangara, a data analyst. A computer science degree, some application development, then a master's in data science: that technical background mostly serves one purpose — making data trustworthy before analysing it. That's where I spend most of my time, because an analysis is never worth more than the dataset behind it. Then come the statistics, the machine learning, and the reporting work — explaining a result as clearly as producing it. I'm open to permanent roles, freelance work and apprenticeships alike.",
+    body: "I'm Yann Niangara, a data analyst. A computer science degree, some application development, then a master's in data science: that technical background mostly serves one purpose — making data trustworthy before analysing it. That's where I spend most of my time, because an analysis is never worth more than the dataset behind it. Then come the statistics, the machine learning, and the reporting work — explaining a result as clearly as producing it. I'm open to permanent roles and freelance work alike.",
     cta: { label: "MY BACKGROUND", href: linkedinProfile },
     /** Figures confirmed by Yann on 22 December 2026: the projects are those on the site. */
     stats: [
@@ -222,7 +222,7 @@ export const en: SiteContent = {
       },
       {
         title: "WHAT KIND OF ROLE ARE YOU LOOKING FOR?",
-        body: "I'm open to permanent roles and freelance work, and an apprenticeship remains an option. The format matters less than the subject: projects where data leads to a decision or a tool people actually use.",
+        body: "I'm open to permanent roles and freelance work. The format matters less than the subject: projects where data leads to a decision or a tool people actually use.",
       },
       {
         title: "HOW DO YOU APPROACH A DATA PROJECT?",
@@ -273,12 +273,11 @@ export const en: SiteContent = {
   contact: {
     title: "LET'S WORK TOGETHER",
     intro:
-      "A role, a freelance project or an apprenticeship: tell me what you need and I'll reply within 24 hours.",
+      "A role or a freelance project: tell me what you need and I'll reply within 24 hours.",
     submitLabel: "SEND",
     submittingLabel: "SENDING…",
     subjectLabels: {
       job: "Permanent role",
-      apprenticeship: "Apprenticeship",
       freelance: "Freelance project",
       other: "Something else",
     },

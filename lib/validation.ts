@@ -12,7 +12,6 @@ import type { ContactContent } from "@/content/types";
  */
 export const CONTACT_SUBJECTS = [
   "job",
-  "apprenticeship",
   "freelance",
   "other",
 ] as const;
@@ -22,7 +21,6 @@ export type ContactSubject = (typeof CONTACT_SUBJECTS)[number];
 /** Libellés français, utilisés dans l'email de notification. */
 export const SUBJECT_LABELS_FR: Record<ContactSubject, string> = {
   job: "Poste (CDI/CDD)",
-  apprenticeship: "Alternance",
   freelance: "Mission freelance",
   other: "Autre",
 };
