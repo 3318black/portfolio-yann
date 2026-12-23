@@ -51,7 +51,7 @@ export const fr: SiteContent = {
     title:
       "Vos Données Contiennent Déjà Les Réponses. Mon Métier Est De Les Rendre Lisibles.",
     subtitle:
-      "Data analyst diplômé en data science. Je remets en état les jeux de données les plus imparfaits, j'en tire des analyses statistiques et prédictives fiables, et j'en restitue une lecture claire sous Looker Studio.",
+      "Data analyst diplômé en data science. Je remets en état les jeux de données les plus imparfaits, j'en tire des analyses statistiques et prédictives fiables, et j'en restitue une lecture claire sous Power BI ou Looker Studio.",
     cta: { label: "projets sélectionnés", href: NAV_ANCHORS.projects },
     strip: {
       text: "Découvrez mon parcours — licence en informatique, développement d'applications, master en data science — et les projets qui ont construit ma manière de travailler.",
@@ -78,7 +78,7 @@ export const fr: SiteContent = {
       },
       {
         title: "4. VISUALISATION & RESTITUTION",
-        body: "Looker Studio pour les tableaux de bord partagés, Matplotlib et Seaborn pour l'analyse. Des graphiques choisis pour la question posée et commentés, pour qu'une équipe non technique sache quoi en faire.",
+        body: "Power BI et Looker Studio pour les tableaux de bord partagés, Matplotlib et Seaborn pour l'analyse. Des graphiques choisis pour la question posée et commentés, pour qu'une équipe non technique sache quoi en faire.",
       },
       {
         title: "5. SQL & BASES DE DONNÉES",
@@ -221,7 +221,7 @@ export const fr: SiteContent = {
     items: [
       {
         title: "QUELLES TECHNOLOGIES MAÎTRISEZ-VOUS ?",
-        body: "Python (Pandas, NumPy, scikit-learn) et SQL au quotidien, PostgreSQL pour les bases, Looker Studio pour les tableaux de bord partagés. FastAPI et Flask quand un traitement doit être exposé, Git pour le versionnement.",
+        body: "Python (Pandas, NumPy, scikit-learn) et SQL au quotidien, PostgreSQL pour les bases, Power BI (DAX, Power Query) et Looker Studio pour les tableaux de bord partagés. FastAPI et Flask quand un traitement doit être exposé, Git pour le versionnement.",
       },
       {
         title: "QUEL TYPE DE POSTE RECHERCHEZ-VOUS ?",
@@ -229,7 +229,7 @@ export const fr: SiteContent = {
       },
       {
         title: "COMMENT TRAVAILLEZ-VOUS SUR UN PROJET DATA ?",
-        body: "Cadrage de la question métier, puis un audit de qualité systématique : tant que le jeu de données n'est pas fiable, l'analyse ne veut rien dire. Viennent ensuite l'exploration, la modélisation si elle se justifie, et la restitution — rapport, tableau de bord Looker Studio ou API selon l'usage. Chaque décision de nettoyage est documentée et reproductible.",
+        body: "Cadrage de la question métier, puis un audit de qualité systématique : tant que le jeu de données n'est pas fiable, l'analyse ne veut rien dire. Viennent ensuite l'exploration, la modélisation si elle se justifie, et la restitution — rapport, tableau de bord Power BI ou Looker Studio, ou API selon l'usage. Chaque décision de nettoyage est documentée et reproductible.",
       },
       {
         title: "AVEZ-VOUS DÉJÀ TRAVAILLÉ EN ÉQUIPE ?",

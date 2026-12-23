@@ -49,7 +49,7 @@ export const es: SiteContent = {
     title:
       "Sus Datos Ya Contienen Las Respuestas. Mi Trabajo Es Hacerlas Legibles.",
     subtitle:
-      "Data analyst con un máster en ciencia de datos. Pongo en orden los conjuntos de datos más imperfectos, extraigo de ellos análisis estadísticos y predictivos fiables, y devuelvo una lectura clara en Looker Studio.",
+      "Data analyst con un máster en ciencia de datos. Pongo en orden los conjuntos de datos más imperfectos, extraigo de ellos análisis estadísticos y predictivos fiables, y devuelvo una lectura clara en Power BI o Looker Studio.",
     cta: { label: "proyectos destacados", href: NAV_ANCHORS.projects },
     strip: {
       text: "Descubra mi trayectoria — grado en informática, desarrollo de aplicaciones, máster en ciencia de datos — y los proyectos que han formado mi manera de trabajar.",
@@ -76,7 +76,7 @@ export const es: SiteContent = {
       },
       {
         title: "4. VISUALIZACIÓN Y PRESENTACIÓN",
-        body: "Looker Studio para los cuadros de mando compartidos, Matplotlib y Seaborn para el análisis. Gráficos elegidos según la pregunta planteada y comentados, para que un equipo no técnico sepa qué hacer con ellos.",
+        body: "Power BI y Looker Studio para los cuadros de mando compartidos, Matplotlib y Seaborn para el análisis. Gráficos elegidos según la pregunta planteada y comentados, para que un equipo no técnico sepa qué hacer con ellos.",
       },
       {
         title: "5. SQL Y BASES DE DATOS",
@@ -219,7 +219,7 @@ export const es: SiteContent = {
     items: [
       {
         title: "¿QUÉ TECNOLOGÍAS UTILIZA?",
-        body: "Python (Pandas, NumPy, scikit-learn) y SQL a diario, PostgreSQL para las bases de datos y Looker Studio para los cuadros de mando compartidos. FastAPI y Flask cuando hay que exponer un proceso, Git para el control de versiones.",
+        body: "Python (Pandas, NumPy, scikit-learn) y SQL a diario, PostgreSQL para las bases de datos, y Power BI (DAX, Power Query) y Looker Studio para los cuadros de mando compartidos. FastAPI y Flask cuando hay que exponer un proceso, Git para el control de versiones.",
       },
       {
         title: "¿QUÉ TIPO DE PUESTO BUSCA?",
@@ -227,7 +227,7 @@ export const es: SiteContent = {
       },
       {
         title: "¿CÓMO ABORDA UN PROYECTO DE DATOS?",
-        body: "Definición de la pregunta de negocio y después una auditoría de calidad sistemática: mientras el conjunto de datos no sea fiable, el análisis no significa nada. Vienen luego la exploración, el modelado cuando se justifica, y la presentación — informe, cuadro de mando en Looker Studio o API según el uso. Cada decisión de limpieza queda documentada y es reproducible.",
+        body: "Definición de la pregunta de negocio y después una auditoría de calidad sistemática: mientras el conjunto de datos no sea fiable, el análisis no significa nada. Vienen luego la exploración, el modelado cuando se justifica, y la presentación — informe, cuadro de mando en Power BI o Looker Studio, o API según el uso. Cada decisión de limpieza queda documentada y es reproducible.",
       },
       {
         title: "¿HA TRABAJADO EN EQUIPO?",
